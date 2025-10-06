@@ -16,7 +16,6 @@ This is a small project I built as part of a Frontend Mentor challenge. The goal
 ![html Screenshot](./images/Solution_html.png)
 ![CSS Screenshot](./images/Solution_CSS.png)
 
-
 ### Built with
 
 - Semantic HTML5 markup
